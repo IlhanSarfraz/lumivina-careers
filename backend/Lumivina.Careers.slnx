@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Lumivina.Careers.API/Lumivina.Careers.API.csproj" />
+    <Project Path="src/Lumivina.Careers.Application/Lumivina.Careers.Application.csproj" />
+    <Project Path="src/Lumivina.Careers.Domain/Lumivina.Careers.Domain.csproj" />
+    <Project Path="src/Lumivina.Careers.Infrastructure/Lumivina.Careers.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Lumivina.Careers.IntegrationTests/Lumivina.Careers.IntegrationTests.csproj" />
+    <Project Path="tests/Lumivina.Careers.UnitTests/Lumivina.Careers.UnitTests.csproj" />
+  </Folder>
+</Solution>
